@@ -124,7 +124,7 @@ The Streamlit dashboard provides:
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Navadeep7S/Zippto-Night-Owl.git
 cd Zippto-Night-Owl
 ```
 
@@ -146,7 +146,7 @@ streamlit run dashboard/app.py
 |---|---|
 | M1 | Data Quality Assessment |
 | M2 | Unit Economics Analysis |
-| M3 | 12 Business Questions |
+| M3 | 9 Business Questions |
 | M4 | Experiment Readout |
 | M5 | Interactive Dashboard |
 | M6 | CFO Business Memo |
