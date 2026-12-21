@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+data/raw/
+data/processed/
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
